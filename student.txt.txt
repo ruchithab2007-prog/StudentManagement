@@ -1,0 +1,5 @@
+Student Management system
+
+student name=ruchitha
+usn=4GW25CS081
+department=cse
